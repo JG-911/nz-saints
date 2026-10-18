@@ -1,11 +1,11 @@
-<!-- NZ Saints and Commemorations | Version 1.9.13 -->
+<!-- NZ Saints and Commemorations | Version 1.9.14 -->
 # Approved full widget: GitHub and Weebly instructions
 
-Local unpublished preparation, version **1.9.13**. This package contains the compact layout with the local review changes. Nothing has been uploaded or published by this preparation; both live sites remain at 1.9.9. Publication requires a separate user instruction. Older v-numbered folders, weebly-live-embed.html and the older Production Upload Guide describe the retained earlier renderer.
+Local unpublished preparation, version **1.9.14**. This package contains the compact layout with the local review changes. Nothing has been uploaded or published by this preparation; both live sites were verified at 1.9.13 on 18 October 2026. Publication requires a separate user instruction. Older v-numbered folders, weebly-live-embed.html and the older Production Upload Guide describe the retained earlier renderer.
 
 ## What to upload when you are ready
 
-Extract github-ready-v1.9.13.zip (the matching github-ready.zip is also supplied). It contains just these three files, with no release folder:
+Extract github-ready-v1.9.14.zip (the matching github-ready.zip is also supplied). It contains just these three files, with no release folder:
 
 - saints-widget.html — the complete approved widget and its calendar, brief and liturgical/prayer material.
 - saints-embed.js — the small Weebly loader and automatic height adjustment.
@@ -13,7 +13,7 @@ Extract github-ready-v1.9.13.zip (the matching github-ready.zip is also supplied
 
 Upload these files into the **root of JG-911/nz-saints**, alongside any existing files. Do not upload the ZIP itself or put the files inside another github-ready folder. Keep all existing files and older folders intact: the current live embed may still use them. There are no 204 brief files to upload for this package. Do not upload any files to nzpb-sunday-lectionary.
 
-## Updating the existing installation to 1.9.13
+## Updating the existing installation to 1.9.14
 
 When ready to publish, replace these three files at the existing repository root: saints-widget.html, saints-embed.js and README.md. Use the same names and paths; do not create a version folder or delete older files. The loader is included to keep its release metadata aligned; its embedding contract is unchanged.
 
@@ -26,7 +26,7 @@ Uploading/committing to the Pages publishing branch can make this release live a
 1. Open JG-911/nz-saints on GitHub and select its existing Pages publishing branch. Check Settings → Pages if unsure; do not change a working Pages configuration.
 2. At the repository root choose Add file → Upload files. Drag in the three files from the extracted ZIP and review the changes. Root README.md will be replaced; existing application files/folders are retained.
 3. Commit only when ready to publish these files. Uploading to a branch used by Pages can publish automatically, even before changing Weebly.
-4. Wait for the Pages deployment to finish. Open https://jg-911.github.io/nz-saints/saints-widget.html and confirm the date, visible version 1.9.13, a brief, and a readings dropdown. This address has been prepared, not verified live.
+4. Wait for the Pages deployment to finish. Open https://jg-911.github.io/nz-saints/saints-widget.html and confirm the date, visible version 1.9.14, a brief, and a readings dropdown. This address has been prepared, not verified live.
 5. Only after that check, replace the existing Saints Embed Code contents in Weebly with the complete block below. Replace the Saints widget block only; leave the Sundays/Lectionary block alone. Use Edit Custom HTML, select all the old Saints code and paste this block. Do not append it to the old code.
 6. Publish Weebly only when ready. Check the published page on desktop/mobile, expand and close a panel, and check its height. A preview in the Weebly editor alone does not verify the published page.
 
@@ -35,7 +35,7 @@ Uploading/committing to the Pages publishing branch can make this release live a
 Copy the complete contents of weebly-full-widget-embed.html, or this identical block:
 
 ```html
-<!-- NZ Saints and Commemorations | Version 1.9.13 | stable full-widget embed -->
+<!-- NZ Saints and Commemorations | Version 1.9.14 | stable full-widget embed -->
 <div data-nzsc-embed style="width:100%;min-width:0;">
   <p data-nzsc-fallback><a href="https://jg-911.github.io/nz-saints/saints-widget.html" target="_blank" rel="noopener noreferrer">Open NZ Saints and Commemorations</a></p>
 </div>
@@ -64,6 +64,10 @@ The complete page is about 1.4 MB before transfer compression. Brief/prayer/prop
 
 Seven individual legacy FAS alternative Psalm references remain unverified and unlinked; confirmed primary Bible references are used. November ordinands uses 23–29 November inclusive each year, including Sundays: the user's approved interpretation of the week before St Andrew's Day, with differences in annual Lectionary labels documented in the research. The additional special Sundays, missionary intercession, World Day of Prayer, National Bible Sunday and NZPB self-examination/devotion rules are included. The 2026 Disability Sunday liturgical pack is not silently reused in later years: the annual focus still appears, with a link for that year's resources. Full biographies and unconfirmed additional observances remain deferred. This package does not resolve those research issues by inference.
 
+## Choice of bishop collects
+
+Both current NZPB For a Bishop or Pastor collects are offered in one shared Collects dropdown, using the same bishop first names. Two columns appear from 480px actual content width; smaller containers stack the prayers. Original templates and adaptation details remain in research files.
+
 ## Discreet source attribution
 
 The bishop collect shows only Adapted from NZPB, in muted 10px text (approximately one-third smaller than the previous note). The prayer remains its usual readable size. Internal notes about names and plural wording stay in project research files.
@@ -74,11 +78,11 @@ The closed two-level Prayer focus heading lists every applicable topic separated
 
 ## Bishops and yearly maintenance
 
-Release 1.9.13 adds all 37 bishops from the 2027 Lectionary on their 33 episcopal ordination anniversary dates. Names, full ordination dates, status/ministry history and printed asterisks appear only on the matching day in Prayer focus. The public panel omits the source-edition label; source evidence remains in the project records. An asterisk means retired or outside this Church. David Rice uses the user-confirmed 7 June. New entries show New in YYYY only in their confirmed first-listed year, independently of ordination year; Susan Hinemoa Wallace is new in 2027.
+Release 1.9.14 adds all 37 bishops from the 2027 Lectionary on their 33 episcopal ordination anniversary dates. Names, full ordination dates, status/ministry history and printed asterisks appear only on the matching day in Prayer focus. The public panel omits the source-edition label; source evidence remains in the project records. An asterisk means retired or outside this Church. David Rice uses the user-confirmed 7 June. New entries show New in YYYY only in their confirmed first-listed year, independently of ordination year; Susan Hinemoa Wallace is new in 2027.
 
 Review the new official Lectionary each late October/early November. The project maintenance file is Annual Lectionary Update Checklist.md, supplied with the full local project archive, with edition hashes/page numbers, comparison rules, known limitations and a review log. The annual reminder is 28 October at 09:00 NZ time; it requests a report, without automatically changing or publishing anything. The bishop reminder checks only names added or removed. Existing ordination dates are permanent and need no annual reconfirmation; capture source details and prayer names for new entries only. Separate annual prayer-resource maintenance does not broaden that reminder. Preserve fixed saints. Keep annual review evidence and uncertainty in the project files, not in the public panel. Do not treat an omitted bishop as deceased by inference.
 
-Suggested commit: Release v1.9.13: simplify bishop collect attribution
+Suggested commit: Release v1.9.14: offer both bishop collects
 
 ## Verification and rollback
 
