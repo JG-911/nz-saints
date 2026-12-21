@@ -1,11 +1,11 @@
-<!-- NZ Saints and Commemorations | Version 1.9.15 -->
+<!-- NZ Saints and Commemorations | Version 1.9.19 -->
 # Approved full widget: GitHub and Weebly instructions
 
-Local unpublished preparation, version **1.9.15**. This package contains the compact layout with the local review changes. Nothing has been uploaded or published by this preparation; the last recorded verification of both live sites is 1.9.14 on 18 October 2026. Publication requires a separate user instruction. Older v-numbered folders, weebly-live-embed.html and the older Production Upload Guide describe the retained earlier renderer.
+Local unpublished preparation, version **1.9.19**. This package contains the compact layout with the local review changes. Nothing has been uploaded or published by this preparation; the last recorded verification of both live sites is 1.9.15 on 19 December 2026. Publication requires a separate user instruction. Older v-numbered folders, weebly-live-embed.html and the older Production Upload Guide describe the retained earlier renderer.
 
 ## What to upload when you are ready
 
-Extract github-ready-v1.9.15.zip (the matching github-ready.zip is also supplied). It contains just these three files, with no release folder:
+Extract github-ready-v1.9.19.zip (the matching github-ready.zip is also supplied). It contains just these three files, with no release folder:
 
 - saints-widget.html — the complete approved widget and its calendar, brief and liturgical/prayer material.
 - saints-embed.js — the small Weebly loader and automatic height adjustment.
@@ -13,7 +13,7 @@ Extract github-ready-v1.9.15.zip (the matching github-ready.zip is also supplied
 
 Upload these files into the **root of JG-911/nz-saints**, alongside any existing files. Do not upload the ZIP itself or put the files inside another github-ready folder. Keep all existing files and older folders intact: the current live embed may still use them. There are no 204 brief files to upload for this package. Do not upload any files to nzpb-sunday-lectionary.
 
-## Updating the existing installation to 1.9.15
+## Updating the existing installation to 1.9.19
 
 When ready to publish, replace these three files at the existing repository root: saints-widget.html, saints-embed.js and README.md. Use the same names and paths; do not create a version folder or delete older files. The loader is included to keep its release metadata aligned; its embedding contract is unchanged.
 
@@ -26,7 +26,7 @@ Uploading/committing to the Pages publishing branch can make this release live a
 1. Open JG-911/nz-saints on GitHub and select its existing Pages publishing branch. Check Settings → Pages if unsure; do not change a working Pages configuration.
 2. At the repository root choose Add file → Upload files. Drag in the three files from the extracted ZIP and review the changes. Root README.md will be replaced; existing application files/folders are retained.
 3. Commit only when ready to publish these files. Uploading to a branch used by Pages can publish automatically, even before changing Weebly.
-4. Wait for the Pages deployment to finish. Open https://jg-911.github.io/nz-saints/saints-widget.html and confirm the date, visible version 1.9.15, a brief, and a readings dropdown. This address has been prepared, not verified live.
+4. Wait for the Pages deployment to finish. Open https://jg-911.github.io/nz-saints/saints-widget.html and confirm the date, visible version 1.9.19, a brief, and a readings dropdown. This address has been prepared, not verified live.
 5. Only after that check, replace the existing Saints Embed Code contents in Weebly with the complete block below. Replace the Saints widget block only; leave the Sundays/Lectionary block alone. Use Edit Custom HTML, select all the old Saints code and paste this block. Do not append it to the old code.
 6. Publish Weebly only when ready. Check the published page on desktop/mobile, expand and close a panel, and check its height. A preview in the Weebly editor alone does not verify the published page.
 
@@ -35,7 +35,7 @@ Uploading/committing to the Pages publishing branch can make this release live a
 Copy the complete contents of weebly-full-widget-embed.html, or this identical block:
 
 ```html
-<!-- NZ Saints and Commemorations | Version 1.9.15 | stable full-widget embed -->
+<!-- NZ Saints and Commemorations | Version 1.9.19 | stable full-widget embed -->
 <div data-nzsc-embed style="width:100%;min-width:0;">
   <p data-nzsc-fallback><a href="https://jg-911.github.io/nz-saints/saints-widget.html" target="_blank" rel="noopener noreferrer">Open NZ Saints and Commemorations</a></p>
 </div>
@@ -54,13 +54,13 @@ Stable URLs can remain cached briefly. Wait for Pages to finish, reload the page
 
 Official guidance: [GitHub Desktop commits](https://docs.github.com/en/desktop/making-changes-in-a-branch/committing-and-reviewing-changes-to-your-project-in-github-desktop), [pushing changes](https://docs.github.com/en/desktop/making-changes-in-a-branch/pushing-changes-to-github-from-github-desktop), [Pages publishing source](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
 
-## Changes in 1.9.15
+## Changes in 1.9.19
 
-Adds fourteen approved editorial prayer invitations on dates without a saint/commemoration or prayer focus. One repeatable shuffled choice per Pacific/Auckland civil day stays the same on refresh and across browser timezones. A prayer focus retains Join in the prayer focus below. No additional files are fetched for these messages. These invitations are editorial text, not quotations from NZPB/FAS. The existing loader address and Weebly code contract are unchanged.
+Includes all approved additions since live 1.9.15: named alternate dates; confirmed complete NZPB/Lectionary primary readings for sixteen observances (twenty civil records); only distinct FAS alternative items; Thomas Job 42:1–6; plain NZPB and clickable Bible Psalm numbering where forms differ; and small historical NZPB links instead of embedded historical text. The All Saints source extraction separates its sentence from three prayers after Communion. Existing daily invitations, bishops, annual prayer focuses, responsive layout and closed material controls remain.
 
 ## Included behaviour and remaining source checks
 
-Includes the approved full review: all fixed civil-date saints and short FAS briefs, current NZPB-first sentences/collects/readings, separate closed FAS alternatives and historical material, pale blue title tabs, separate sage prayer focus, yearly focus rules, movable Corpus Christi, empty-day invitation, Auckland date/weekday and subtle version. About and Sentence, Collect and Readings are closed outer dropdowns. Separate Sentence, Collects, Readings and Post Communion dropdowns sit inside the latter where material is available, also closed initially. Prayer focus below uses the matching outer and nested structure. Opening Collects shows every collect. Each section has a bottom close button, with Open all/Close all controls scoped to its commemoration or prayer focus. Names/years/macrons, optional/bracketed readings and NRSVA links retain the approved handling. No date selector or review controls are shipped in the public widget.
+Includes the approved full review: all fixed civil-date saints and short FAS briefs, current NZPB-first sentences/collects/readings, separate closed FAS alternatives and small historical source links, pale blue title tabs, separate sage prayer focus, yearly focus rules, movable Corpus Christi, empty-day invitation, Auckland date/weekday and subtle version. About and Sentence, Collect and Readings are closed outer dropdowns. Separate Sentence, Collects, Readings and Post Communion dropdowns sit inside the latter where material is available, also closed initially. Prayer focus below uses the matching outer and nested structure. Opening Collects shows every collect. Each section has a bottom close button, with Open all/Close all controls scoped to its commemoration or prayer focus. Names/years/macrons, optional/bracketed readings and NRSVA links retain the approved handling. No date selector or review controls are shipped in the public widget.
 
 The fixed calendar has all 366 month/day keys. Leap years and non-leap century years are handled by the Gregorian civil date; a non-leap year does not invent 29 February. Movable prayer focuses use the actual year. The review's artificial Feb-29 selector can advance to a leap year; the public widget has no selector and always uses today's Auckland date.
 
@@ -86,7 +86,7 @@ The widget retains all 37 bishops from the 2027 Lectionary on their 33 episcopal
 
 Review the new official Lectionary each late October/early November. The project maintenance file is Annual Lectionary Update Checklist.md, supplied with the full local project archive, with edition hashes/page numbers, comparison rules, known limitations and a review log. The annual reminder is 28 October at 09:00 NZ time; it requests a report, without automatically changing or publishing anything. The bishop reminder checks only names added or removed. Existing ordination dates are permanent and need no annual reconfirmation; capture source details and prayer names for new entries only. Separate annual prayer-resource maintenance does not broaden that reminder. Preserve fixed saints. Keep annual review evidence and uncertainty in the project files, not in the public panel. Do not treat an omitted bishop as deceased by inference.
 
-Suggested commit: v1.9.15: add stable daily prayer invitations on empty days
+Suggested commit: v1.9.19: add stable daily prayer invitations on empty days
 
 ## Verification and rollback
 
